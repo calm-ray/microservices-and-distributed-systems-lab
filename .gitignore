@@ -1,0 +1,47 @@
+# Compiled class files & Maven build outputs
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.jar
+*.war
+*.ear
+*.log
+
+# Maven Wrapper (Keep wrapper properties & jar, or ignore jar if preferred)
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA (Ignore entire folder to avoid personal workspace clutter)
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.kotlin
+
+# Other IDEs (Eclipse, NetBeans, VS Code)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+.vscode/
+
+# Environment & Secrets (Crucial for microservices/Docker)
+.env
+*.env
+application-local.yml
+application-local.properties
+
+# OS generated files
+.DS_Store
+Thumbs.db
