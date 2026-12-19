@@ -2,5 +2,5 @@ package org.example.fraud;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-public interface FraudCheckHistoryRepository extends JpaRepository<FraudCheckHistoryRequest, Integer> {
+public interface FraudCheckHistoryRepository extends JpaRepository<FraudCheckHistory, Integer> {
 }

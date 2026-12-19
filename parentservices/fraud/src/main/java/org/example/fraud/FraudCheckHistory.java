@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
 @Builder
 @Data
 @Entity
-public class FraudCheckHistoryRequest {
+public class FraudCheckHistory {
     @Id
     @SequenceGenerator(
             name = "fraud_id_sequence",

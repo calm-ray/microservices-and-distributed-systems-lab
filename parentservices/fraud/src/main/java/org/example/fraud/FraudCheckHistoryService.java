@@ -13,7 +13,7 @@ public class FraudCheckHistoryService {
 
     public Boolean isFraudulent(Integer customerId) {
         fraudCheckHistoryRepository.save(
-                FraudCheckHistoryRequest.builder()
+                FraudCheckHistory.builder()
                         .isFraudster(false)
                         .customerId(customerId)
                         .createdAt(LocalDateTime.now())
